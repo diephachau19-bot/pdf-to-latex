@@ -1,0 +1,6 @@
+{
+  "name": "PDF to LaTeX Converter",
+  "description": "Chuyển đổi tài liệu PDF, hình ảnh công thức toán, bảng biểu và bài báo khoa học thành mã LaTeX chuẩn với trình xem trước KaTeX, biên tập viên và xuất file.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
